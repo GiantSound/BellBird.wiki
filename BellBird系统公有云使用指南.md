@@ -3,7 +3,8 @@
 
 # <a name="_toc20568"></a>**一、登录管理系统**
 ## <a name="_toc6806"></a>**1.1登陆系统**
-在电脑IE浏览器地址栏中输入系统地址： http://wxt.giantsound.cn/tadiao/cms/#/layout，填写用户账号和密码。
+在电脑IE浏览器地址栏中输入系统地址： h
+ttp://wxt.giantsound.cn/tadiao/cms/#/layout，填写用户账号和密码。
 
 
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/52f9cc83-2020-47b3-bcd4-9b0e57fc3213)
@@ -18,6 +19,7 @@
 点击“立即登录”进入系统，用户登录后页面。
 
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/358e40c7-6ab9-4356-9eb1-fc3313815cde)
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/b955caa4-6df3-4e66-af9b-ed32c4d6ebdc)
 
 
@@ -27,6 +29,7 @@
 
 ## <a name="_toc6053"></a><a name="_toc29796"></a><a name="_toc13739"></a><a name="_toc6449"></a><a name="_toc4226"></a><a name="_toc30235"></a><a name="_toc8214"></a><a name="_toc3192"></a><a name="_toc23185"></a><a name="_toc14176"></a><a name="_toc21594"></a><a name="_toc29177"></a><a name="_toc11937"></a>**1.3修改密码**
 1. 点击右上方账户名称进入个人中心修改密码。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/fb65d274-5fc7-40f5-8645-e23acaf81785)
 
 
@@ -48,6 +51,7 @@
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/ef7e81f1-0ce7-47c3-baf1-a821e18f6e4b)
 
    （2）进入用户管理页，点击新增按钮，弹出新增用户弹框，输入账号、姓名，也可选择用户角色，角色可以为管理员或是操作员。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/07a81def-c459-46eb-9fee-15958bf4f032)
 
    ### <a name="_toc6876"></a>**2.1.2用户配置**
@@ -76,6 +80,7 @@
 2. a.用户角色为操作员-配置设备
 
    即配置了之后该操作员仅拥有该设备的操作权限。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/b96d9ca5-0c84-4af5-90bd-8f0d55d17ba2)
 
 
@@ -125,7 +130,8 @@
    （注：若用户未配置邮箱，将无法收到导出的设备信息表）
 
    ### <a name="_toc7673"></a>**2.3.2设备操作**
-   点击操作按钮，进入设备操作页。	
+   点击操作按钮，进入设备操作页。
+	
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/f5922cbb-3c31-4acd-bcf7-73ba7f3ecbe7)
 
    1、音频播放
@@ -181,6 +187,7 @@
    1）前提条件：执行录音喊话功能时需使用谷歌浏览器运作此管理系统。
 
    2）打开谷歌浏览器，并输入chrome://flags网址进入，并在顶部搜索栏内输入insecure进行查找，并在输入框内输入服务器IP，最后点击下拉右侧选项框选择Enabled。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/35f6c62d-ebf4-4222-8378-20314897ba88)
 
 
@@ -267,6 +274,7 @@
    1）开关配置：开关打开，接收高低电平信号，设备监测到高低电平信号会根据对应的逻辑播报对应配置的提示音频；开关关闭，不做处理
 
    2）红/绿/绿闪音频配置：从下拉列表中选择音频文件进行配置。下拉列表为已上传至设备的音频文件。（将音频文件上传至设备，步骤参考：2.3.2—**文件管理**功能）
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/b4eb4e7e-d145-4fcf-a7ac-6869cd558578)
 
 
@@ -278,6 +286,7 @@
    1）开关配置：开关打开，接收高低电平信号；开关关闭，不做处理
 
    2）红/绿/绿闪音频配置：从下拉列表中选择音频文件进行配置。下拉列表为已上传至设备的音频文件。（将音频文件上传至设备，步骤参考：2.3.2—**文件管理**功能）
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/54b30498-1f9a-4c22-b26f-7f1958560a87)
 
 
@@ -316,6 +325,7 @@
    17、服务配置
 
    a.点击服务配置按钮，下拉选择MQTT服务平台
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/045f1180-307b-425f-ac07-a8ff874edc7b)
    b.选择服务平台后，页面展示对应的配置信息。输入用户名、密码，确认下发即可配置MQTT服务平台。下发后，设备自动重启，并接入已配置的MQTT平台。（注：为了安全考虑，每台设备对应独立的账户密码）
 
@@ -356,6 +366,7 @@ a.在基础信息一栏内可修改设备名称，选择其设备分组。
    （3）添加音频播放任务：
 
    a.点击右下角添加子任务按钮出现播放任务弹框。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/c960b70c-96b0-413d-ba09-cf08840af19b)
 
    b.选择任务的播放时间、类型及内容，播放任务可添加多个。信息填写完毕并确保音频已上传到设备后，点击确定即可新增定时音频播放任务。（注：播放类型为音频文件时，可点击校验按钮，查看音频文件是否已上传至设备，若有未上传的设备，可点击同步按钮，会自动上传，点击刷新，可查看上传结果）
@@ -407,11 +418,13 @@ a.点击“添加”按钮出现任务弹框，选择任务时间、信号监听
 （1）主从播放策略：
 
 a.点击右侧操作栏详情按钮，跳转至分组详情页。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/f969da08-2b5e-46f6-9cef-bcf0ce1e8997)
 
 b.点击更新设备按钮，勾选设备至已添加列表下，确认提交后，即可将选
 
 择设备绑定至该分组下。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/494dfa3e-50ee-4861-90b3-76e91b7b37c1)
 
 
@@ -420,6 +433,7 @@ c.一个分组下可存在多个主设备、从设备。设备新增到分组下
 设备。点击“设置”按钮，即可将从设备更新为主设备。点击“还原”按钮，
 
 即可将主设备更新为从设备。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/6d45aaa0-4d13-484e-9adf-28c72b0e8c6a)
 
 
@@ -436,6 +450,7 @@ a.点击右侧操作栏详情按钮，跳转至分组详情页。
 b.点击更新设备按钮，勾选设备至已添加列表下，确认提交后，即可将选
 
 择设备绑定至该分组下。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/4092911d-b714-4348-97e1-c8d448385004)
 
 
@@ -443,6 +458,7 @@ b.点击更新设备按钮，勾选设备至已添加列表下，确认提交后
 （3）解绑
 
 点击解绑按钮，即可解除设备与分组绑定关系，将设备从该分组下删除。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/da97372c-eda2-41ff-ad53-d02a2bb7d7d0)
 
 
@@ -475,22 +491,27 @@ b.新增分组并添加设备后请先点击启用按钮启用该分组。
 a.媒体库上传音频文件
 
 点击左侧主菜单栏媒体库--音频文件进入页面，点击上传，从本地选择音频文件，确认后即可将音频上传至媒体库。（注：上传时最大支持音频文件大小：5Mb）
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/3b4e81d5-08b6-421e-bda9-58d29f13257e)
 
 
 <a name="_toc18819"></a>b.音频上传成功后可进行试听、下载、删除
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/fcceed7d-cead-4636-ac4d-10a584c94aa2)
 
 
 c.音频文件批量移交
 
 点击左侧主菜单媒体库--音频文件进入页面，勾选要移交的文件，点击批量移交，弹出移交组织弹窗，选择组织，点击确定，即可批量移交音频文件。
+
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/6ee94efd-ca63-4641-a9f1-25879265ed86)
 
 ### <a name="_toc12397"></a><a name="_2.6.2语音合成管理"></a>**2.6.2语音合成管理**
 a.新增语音合成模板
 
 点击左侧主菜单媒体库--语音合成进入页面，点击新增，填写模板标题、播报内容。点击保存，即可自定义新增语音合成模板。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/1bd02e3f-2733-43d9-b4d5-97f084cecf49)
 
 ### <a name="_toc32074"></a><a name="_2.6.3情报板管理"></a>**2.6.3情报板管理**
@@ -525,6 +546,7 @@ d.删除情报板模板
 1. 删除设备：
 
    进入设备管理页，用户删除设备后，该设备移至回收站。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/249f0590-1825-465c-957b-cccf421f4ba6)
 
 
@@ -535,6 +557,7 @@ d.删除情报板模板
 
 
    （3）删除：
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/d82eba92-df9f-40f3-a2ca-fbc9f74cb080)
 
    点击删除按钮，即可将设备彻底从平台上删除，无法再进行恢复操作。若需重新使用该设备，设备重新上电后出库即可。
@@ -545,6 +568,7 @@ d.删除情报板模板
    corpId：用来标记开发者账号，也就是当前用户ID
 
    appKey：公匙（相当于账号）
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/6b3b2eb6-f89d-4da0-95f3-cd92af5ed614)
 
 
