@@ -117,12 +117,14 @@ ttp://wxt.giantsound.cn/tadiao/cms/#/layout，填写用户账号和密码。
    2--设备信息展示：设备主要信息展示区域
 
    3--设备操作：可查看设备更多详情信息、进行设备操作、删除设备
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/9b43345d-b1fa-4fa0-ba6a-3db25f9ec37f)
 
    （3）导出设备：
 
 1. 若不勾选设备，点击导出设备，默认导出用户所属组织下的所有设备信息
 1. 勾选设备，点击导出设备，即可进行导出勾选设备的全部信息
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/80b099df-c654-47c1-9ab3-96bbd27e799d)
 
    c.将设备信息以excel格式导出发送至用户邮箱，如下图：
@@ -317,6 +319,7 @@ ttp://wxt.giantsound.cn/tadiao/cms/#/layout，填写用户账号和密码。
    （1）开关配置：开关打开，即功能开关打开，设备播放时根据噪声匹配平台配置的方案，从而进行音量自调节；开关关闭，不做处理。
 
    （2）配置方案：下拉选择配置方案（目前支持两种设备3200GS、5200BS），自动显示方案详情。若默认方案与实际需求不符，也可自定义修改方案详情。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/281cb09d-80d1-4a30-89af-105ba99899ee)
 
 
@@ -370,6 +373,7 @@ a.在基础信息一栏内可修改设备名称，选择其设备分组。
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/c960b70c-96b0-413d-ba09-cf08840af19b)
 
    b.选择任务的播放时间、类型及内容，播放任务可添加多个。信息填写完毕并确保音频已上传到设备后，点击确定即可新增定时音频播放任务。（注：播放类型为音频文件时，可点击校验按钮，查看音频文件是否已上传至设备，若有未上传的设备，可点击同步按钮，会自动上传，点击刷新，可查看上传结果）
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/635421ad-81e3-445f-85a2-97a89235fbae)
 
 
@@ -389,6 +393,7 @@ a.点击“添加”按钮出现任务弹框，选择任务时间、信号监听
 
 ### <a name="_toc19217"></a>**2.4.2批量移交**
 进入任务列表详情页，勾选要移交的任务，点击批量移交，弹出移交组织选择框，选择所要移交的组织，点击确定，即可批量移交多个任务。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/22cfef4b-0432-4041-98ef-26f9d7e3215c)
 
 ### <a name="_toc3179"></a>**2.4.3任务查找**
@@ -476,6 +481,7 @@ a.音频配置：进入分组详情页，点击音频配置按钮，下拉选择
 （注：配置默认播放文件时请确保该音频文件是否已成功上传至设备。）
 
 b.新增分组并添加设备后请先点击启用按钮启用该分组。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/08daabee-2e86-4de9-a1b2-64ccae628e86)
 
 （注：请先确保该设备组是否启用后再执行远程操作，否则无效）
@@ -525,12 +531,14 @@ a.查看情报板模板
 b.新增情报板模板
 
 点击左侧主菜单媒体库--情报板进入页面，点击新增按钮，弹窗内输入显示内容、显示特效、字体颜色，点击保存LED模板即可新增成功。
+
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/217c73ef-def3-400a-ab82-cb4408c11dcb)
 
 
 c.编辑情报板模板
 
 ![image](https://github.com/GiantSound/BellBird/assets/167388271/40e3c798-33da-41e3-ad1e-1b6e98d15c72)
+
 点击左侧主菜单媒体库--情报板进入页面，点击编辑按钮，弹窗反显已配置的模板信息，修改后点击保存即可更新成功。
 
 d.删除情报板模板
